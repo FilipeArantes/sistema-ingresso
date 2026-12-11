@@ -9,6 +9,6 @@ class EventosController
 
     public function index()
     {
-        
+        return ['data' => ['teste' => 15], 'message' => 'testando'];
     }
 }

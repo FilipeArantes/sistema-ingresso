@@ -40,6 +40,8 @@ class Roteador
             $metodoController = $rota['metodo_controller'];
             $dados = $controller->$metodoController($this->request);
             $dados = json_encode($dados, JSON_PRETTY_PRINT);
+
+            print $dados;
         }
     }
 
